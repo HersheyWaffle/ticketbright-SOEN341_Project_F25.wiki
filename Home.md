@@ -1,3 +1,42 @@
 ## Welcome to TicketBright wiki!
 Welcome to the official wiki for TicketBright, a ticketing system web application for discovering and purchasing event tickets.  
 This project is developed by the SOEN341 TicketBright team for the Fall 2025 semester.
+
+
+## Features
+### For Students
+
+- **Event Discovery**
+  - Browse and search for events using filters such as date, category, and organization.
+
+- **Event Management**
+  - Save events to personal calendar.
+  - Claim free or paid tickets seamlessly.
+  - Receive a digital ticket with a unique QR code for check-in at the venue.
+
+### For Organizers
+
+- **Event Creation**
+  - Enter detailed event information (title, description, date/time, location, ticket capacity, ticket type).
+
+- **Event Analytics**
+  - Access dashboards showing ticket sales, attendance rates, and remaining capacity.
+
+- **Tools**
+  - Export attendee lists as CSV files.
+  - Validate tickets using an integrated QR scanner (QR code upload or simple file-based input).
+
+### For Administrators
+
+- **Platform Oversight**:
+  - Approve or reject organizer accounts.
+  - Moderate event listings to ensure compliance with university policies.
+
+- **Analytics**:
+  - View global platform statistics, including total events hosted, tickets issued, and attendance trends.
+
+- **Management**:
+  - Manage organizations, assign roles, and oversee platform usage.
+
+### Additional Feature
+  - A chat system is added to the event where students and organizers can discuss, network, and share interests to the event.
