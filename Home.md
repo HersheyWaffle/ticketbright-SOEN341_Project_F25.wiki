@@ -2,6 +2,16 @@
 Welcome to the official wiki for TicketBright, a ticketing system for discovering and purchasing event tickets.  
 This project is developed by the SOEN341 TicketBright team for the Fall 2025 semester.
 
+## Objective
+
+The objective of the project is to:
+- Gain hands-on experience with software development principles.
+- Follow Agile Scrum methodology in a 10-week software development project.
+- Completed four iterative sprints focused on incremental feature delivery.
+- Team collaboration using Agile practices such as sprint planning, iteration reviews, and continuous improvement.
+- Get familiar with GitHub for distributed version control, access control, issue tracking, feature requests, task management, CI, and wikis.
+
+
 ## Project Overview
 TicketBright is a web application designed to simplify the event discovery and ticket purchasing process.  
 It allows users to browse a wide variety of events, view detailed information, and securely purchase tickets.  
