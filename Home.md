@@ -46,3 +46,10 @@ The application supports three main user roles (students, organizers, administra
 
 ### Additional Feature
   - A chat system is added to the event where students and organizers can discuss, network, and share interests to the event.
+
+## Technology Stack
+- Frontend: HTML, CSS and JavaScript 
+- Backend: Node.js with Express
+- Database: SQLite
+- Version Control: GitHub
+- Development Approach: Agile Scrum
