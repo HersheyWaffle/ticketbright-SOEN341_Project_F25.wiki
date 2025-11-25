@@ -54,6 +54,9 @@ The application supports three main user roles (students, organizers, administra
 - Version Control: GitHub
 - Development Approach: Agile Scrum
 
-## Architecture and Block Diagram
-Block Diagram:
-![TicketBright Block Diagram](https://github.com/HersheyWaffle/ticketbright-SOEN341_Project_F25/blob/6318933c20c780b7677597968ea79251f31deb8d/Diagrams/Block%20Diagram.png?raw=true)
+## Architecture and UML Class Diagram
+Overall Architecture:
+![TicketBright Overall Architecture](https://github.com/HersheyWaffle/ticketbright-SOEN341_Project_F25/blob/6318933c20c780b7677597968ea79251f31deb8d/Diagrams/Block%20Diagram.png?raw=true)  
+
+UML Class Diagram:
+![UML Class Diagram](https://github.com/HersheyWaffle/ticketbright-SOEN341_Project_F25/blob/858ebf67f7736db2fe3d4c610cedb904c983be89/Diagrams/UML%20Class%20Diagram%20.png?raw=true)
